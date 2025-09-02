@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Formulário Dark e Light</title>
+</head>
+
+<body>
+
+    <!-- Cria o contêiner principal com os itens -->
+    <main id="container">
+
+        <!-- Cria o formulário -->
+        <form id="login-form">
+            <!-- Cabeçalho do formulário -->
+            <div id="form-header">
+                <h1>Login</h1>
+                <i id="mode-icon" class="fa-solid fa-moon"></i>
+            </div>
+
+            <!-- Adicina as redes sociais -->
+            <div id="social-media">
+                <a href="#"><img src="img/linkedin.png" alt="Linkedin-Logo"></a>
+                <a href="#"><img src="img/gmail.png" alt="Gmail-Logo"></a>
+                <a href="#"><img src="img/github.png" alt="GitHub-Logo"></a>
+            </div>
+
+            <!-- Adiciona os campos de input -->
+            <div id="inputs">
+                <!-- Nome -->
+                <div class="input-box">
+                    <label for="name">Nome
+                        <div class="input-field">
+                            <i class="fa-solid fa-user"></i>
+                            <input type="text" name="name" id="name">
+                        </div>
+                    </label>
+                </div>
+
+                <!-- E-mail -->
+                <div class="input-box">
+                    <label for="email">E-mail
+                        <div class="input-field">
+                            <i class="fa-solid fa-envelope"></i>
+                            <input type="email" name="email" id="email">
+                        </div>
+                    </label>
+                </div>
+
+                <!-- Senha -->
+                <div class="input-box">
+                    <label for="password">Senha
+                        <div class="input-field">
+                            <i class="fa-solid fa-key"></i>
+                            <input type="password" name="password" id="password">
+                        </div>
+                    </label>
+                </div>
+
+                <!-- Esquece sua senha? -->
+                <div id="forgot-password">
+                    <a href="#">Esqueceu a sua senha?</a>
+                </div>
+            </div>
+
+            <!-- Botão de login -->
+            <button type="submit" id="login-button">Login</button>
+        </form>
+    </main>
+
+    <!-- Conecta o código JS -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
